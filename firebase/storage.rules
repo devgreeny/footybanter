@@ -1,0 +1,57 @@
+rules_version = '2';
+
+// Firebase Storage Security Rules for Banter App
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Helper function: Check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function: Check if user owns the resource
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // User moments (banters)
+    // Path: users/{userId}/moments/{momentId}/{file}
+    match /users/{userId}/moments/{momentId}/{file} {
+      // Allow read if authenticated (friends can view banters)
+      allow read: if isAuthenticated();
+      
+      // Allow write only if user owns the moment
+      allow write: if isOwner(userId);
+      
+      // Validate file types and sizes
+      allow create: if isAuthenticated() && 
+                       request.auth.uid == userId &&
+                       (
+                         // Composite images: max 10MB (larger to accommodate dual-camera composite)
+                         (file == 'composite.jpg' && 
+                          request.resource.size < 10 * 1024 * 1024) ||
+                         // Regular images: max 5MB
+                         (file.matches('.*\\.(jpg|jpeg|png|gif)$') && 
+                          request.resource.size < 5 * 1024 * 1024) ||
+                         // Videos: max 50MB
+                         (file.matches('.*\\.(mp4|mov)$') && 
+                          request.resource.size < 50 * 1024 * 1024)
+                       );
+    }
+    
+    // User profile photos
+    // Path: users/{userId}/profile/{file}
+    match /users/{userId}/profile/{file} {
+      allow read: if isAuthenticated();
+      allow write: if isOwner(userId) && 
+                      file.matches('.*\\.(jpg|jpeg|png)$') &&
+                      request.resource.size < 2 * 1024 * 1024; // Max 2MB
+    }
+    
+    // Deny all other paths
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
+

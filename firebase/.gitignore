@@ -1,0 +1,4 @@
+*.cache
+.firebase/
+serviceAccountKey.json
+

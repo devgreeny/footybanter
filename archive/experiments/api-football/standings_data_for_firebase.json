@@ -1,0 +1,1178 @@
+{
+  "league_39": {
+    "league_id": 39,
+    "league_name": "Premier League",
+    "season": 2025,
+    "standings": [
+      {
+        "rank": 1,
+        "team_id": 42,
+        "team_name": "Arsenal",
+        "points": 26,
+        "played": 11,
+        "goal_diff": 15
+      },
+      {
+        "rank": 2,
+        "team_id": 50,
+        "team_name": "Manchester City",
+        "points": 22,
+        "played": 11,
+        "goal_diff": 15
+      },
+      {
+        "rank": 3,
+        "team_id": 49,
+        "team_name": "Chelsea",
+        "points": 20,
+        "played": 11,
+        "goal_diff": 10
+      },
+      {
+        "rank": 4,
+        "team_id": 746,
+        "team_name": "Sunderland",
+        "points": 19,
+        "played": 11,
+        "goal_diff": 4
+      },
+      {
+        "rank": 5,
+        "team_id": 47,
+        "team_name": "Tottenham",
+        "points": 18,
+        "played": 11,
+        "goal_diff": 9
+      },
+      {
+        "rank": 6,
+        "team_id": 66,
+        "team_name": "Aston Villa",
+        "points": 18,
+        "played": 11,
+        "goal_diff": 3
+      },
+      {
+        "rank": 7,
+        "team_id": 33,
+        "team_name": "Manchester United",
+        "points": 18,
+        "played": 11,
+        "goal_diff": 1
+      },
+      {
+        "rank": 8,
+        "team_id": 40,
+        "team_name": "Liverpool",
+        "points": 18,
+        "played": 11,
+        "goal_diff": 1
+      },
+      {
+        "rank": 9,
+        "team_id": 35,
+        "team_name": "Bournemouth",
+        "points": 18,
+        "played": 11,
+        "goal_diff": -1
+      },
+      {
+        "rank": 10,
+        "team_id": 52,
+        "team_name": "Crystal Palace",
+        "points": 17,
+        "played": 11,
+        "goal_diff": 5
+      },
+      {
+        "rank": 11,
+        "team_id": 51,
+        "team_name": "Brighton",
+        "points": 16,
+        "played": 11,
+        "goal_diff": 2
+      },
+      {
+        "rank": 12,
+        "team_id": 55,
+        "team_name": "Brentford",
+        "points": 16,
+        "played": 11,
+        "goal_diff": 0
+      },
+      {
+        "rank": 13,
+        "team_id": 45,
+        "team_name": "Everton",
+        "points": 15,
+        "played": 11,
+        "goal_diff": -1
+      },
+      {
+        "rank": 14,
+        "team_id": 34,
+        "team_name": "Newcastle",
+        "points": 12,
+        "played": 11,
+        "goal_diff": -3
+      },
+      {
+        "rank": 15,
+        "team_id": 36,
+        "team_name": "Fulham",
+        "points": 11,
+        "played": 11,
+        "goal_diff": -4
+      },
+      {
+        "rank": 16,
+        "team_id": 63,
+        "team_name": "Leeds",
+        "points": 11,
+        "played": 11,
+        "goal_diff": -10
+      },
+      {
+        "rank": 17,
+        "team_id": 44,
+        "team_name": "Burnley",
+        "points": 10,
+        "played": 11,
+        "goal_diff": -8
+      },
+      {
+        "rank": 18,
+        "team_id": 48,
+        "team_name": "West Ham",
+        "points": 10,
+        "played": 11,
+        "goal_diff": -10
+      },
+      {
+        "rank": 19,
+        "team_id": 65,
+        "team_name": "Nottingham Forest",
+        "points": 9,
+        "played": 11,
+        "goal_diff": -10
+      },
+      {
+        "rank": 20,
+        "team_id": 39,
+        "team_name": "Wolves",
+        "points": 2,
+        "played": 11,
+        "goal_diff": -18
+      }
+    ],
+    "title_race": [
+      42,
+      50,
+      49
+    ],
+    "top_four_race": [
+      746,
+      47,
+      66,
+      33,
+      40,
+      35,
+      52,
+      51,
+      55
+    ],
+    "middle_pack": [
+      45
+    ],
+    "relegation_battle": [
+      44,
+      48,
+      65,
+      39,
+      34,
+      36,
+      63
+    ],
+    "last_updated": "2025-11-20T16:33:05.852149+00:00"
+  },
+  "league_140": {
+    "league_id": 140,
+    "league_name": "La Liga",
+    "season": 2025,
+    "standings": [
+      {
+        "rank": 1,
+        "team_id": 541,
+        "team_name": "Real Madrid",
+        "points": 31,
+        "played": 12,
+        "goal_diff": 16
+      },
+      {
+        "rank": 2,
+        "team_id": 529,
+        "team_name": "Barcelona",
+        "points": 28,
+        "played": 12,
+        "goal_diff": 17
+      },
+      {
+        "rank": 3,
+        "team_id": 533,
+        "team_name": "Villarreal",
+        "points": 26,
+        "played": 12,
+        "goal_diff": 14
+      },
+      {
+        "rank": 4,
+        "team_id": 530,
+        "team_name": "Atletico Madrid",
+        "points": 25,
+        "played": 12,
+        "goal_diff": 13
+      },
+      {
+        "rank": 5,
+        "team_id": 543,
+        "team_name": "Real Betis",
+        "points": 20,
+        "played": 12,
+        "goal_diff": 6
+      },
+      {
+        "rank": 6,
+        "team_id": 540,
+        "team_name": "Espanyol",
+        "points": 18,
+        "played": 12,
+        "goal_diff": 0
+      },
+      {
+        "rank": 7,
+        "team_id": 531,
+        "team_name": "Athletic Club",
+        "points": 17,
+        "played": 12,
+        "goal_diff": -1
+      },
+      {
+        "rank": 8,
+        "team_id": 546,
+        "team_name": "Getafe",
+        "points": 17,
+        "played": 12,
+        "goal_diff": -2
+      },
+      {
+        "rank": 9,
+        "team_id": 536,
+        "team_name": "Sevilla",
+        "points": 16,
+        "played": 12,
+        "goal_diff": -1
+      },
+      {
+        "rank": 10,
+        "team_id": 542,
+        "team_name": "Alaves",
+        "points": 15,
+        "played": 12,
+        "goal_diff": 0
+      },
+      {
+        "rank": 11,
+        "team_id": 797,
+        "team_name": "Elche",
+        "points": 15,
+        "played": 12,
+        "goal_diff": -1
+      },
+      {
+        "rank": 12,
+        "team_id": 728,
+        "team_name": "Rayo Vallecano",
+        "points": 15,
+        "played": 12,
+        "goal_diff": -2
+      },
+      {
+        "rank": 13,
+        "team_id": 538,
+        "team_name": "Celta Vigo",
+        "points": 13,
+        "played": 12,
+        "goal_diff": -3
+      },
+      {
+        "rank": 14,
+        "team_id": 548,
+        "team_name": "Real Sociedad",
+        "points": 13,
+        "played": 12,
+        "goal_diff": -3
+      },
+      {
+        "rank": 15,
+        "team_id": 798,
+        "team_name": "Mallorca",
+        "points": 12,
+        "played": 12,
+        "goal_diff": -6
+      },
+      {
+        "rank": 16,
+        "team_id": 727,
+        "team_name": "Osasuna",
+        "points": 11,
+        "played": 12,
+        "goal_diff": -4
+      },
+      {
+        "rank": 17,
+        "team_id": 532,
+        "team_name": "Valencia",
+        "points": 10,
+        "played": 12,
+        "goal_diff": -10
+      },
+      {
+        "rank": 18,
+        "team_id": 547,
+        "team_name": "Girona",
+        "points": 10,
+        "played": 12,
+        "goal_diff": -13
+      },
+      {
+        "rank": 19,
+        "team_id": 539,
+        "team_name": "Levante",
+        "points": 9,
+        "played": 12,
+        "goal_diff": -7
+      },
+      {
+        "rank": 20,
+        "team_id": 718,
+        "team_name": "Oviedo",
+        "points": 8,
+        "played": 12,
+        "goal_diff": -13
+      }
+    ],
+    "title_race": [
+      541,
+      529,
+      533,
+      530
+    ],
+    "top_four_race": [
+      543,
+      540,
+      531,
+      546
+    ],
+    "middle_pack": [
+      536,
+      542,
+      797,
+      728
+    ],
+    "relegation_battle": [
+      532,
+      547,
+      539,
+      718,
+      538,
+      548,
+      798,
+      727
+    ],
+    "last_updated": "2025-11-20T16:33:05.987148+00:00"
+  },
+  "league_135": {
+    "league_id": 135,
+    "league_name": "Serie A",
+    "season": 2025,
+    "standings": [
+      {
+        "rank": 1,
+        "team_id": 505,
+        "team_name": "Inter",
+        "points": 24,
+        "played": 11,
+        "goal_diff": 14
+      },
+      {
+        "rank": 2,
+        "team_id": 497,
+        "team_name": "AS Roma",
+        "points": 24,
+        "played": 11,
+        "goal_diff": 7
+      },
+      {
+        "rank": 3,
+        "team_id": 489,
+        "team_name": "AC Milan",
+        "points": 22,
+        "played": 11,
+        "goal_diff": 8
+      },
+      {
+        "rank": 4,
+        "team_id": 492,
+        "team_name": "Napoli",
+        "points": 22,
+        "played": 11,
+        "goal_diff": 6
+      },
+      {
+        "rank": 5,
+        "team_id": 500,
+        "team_name": "Bologna",
+        "points": 21,
+        "played": 11,
+        "goal_diff": 10
+      },
+      {
+        "rank": 6,
+        "team_id": 496,
+        "team_name": "Juventus",
+        "points": 19,
+        "played": 11,
+        "goal_diff": 4
+      },
+      {
+        "rank": 7,
+        "team_id": 895,
+        "team_name": "Como",
+        "points": 18,
+        "played": 11,
+        "goal_diff": 6
+      },
+      {
+        "rank": 8,
+        "team_id": 488,
+        "team_name": "Sassuolo",
+        "points": 16,
+        "played": 11,
+        "goal_diff": 2
+      },
+      {
+        "rank": 9,
+        "team_id": 487,
+        "team_name": "Lazio",
+        "points": 15,
+        "played": 11,
+        "goal_diff": 4
+      },
+      {
+        "rank": 10,
+        "team_id": 494,
+        "team_name": "Udinese",
+        "points": 15,
+        "played": 11,
+        "goal_diff": -5
+      },
+      {
+        "rank": 11,
+        "team_id": 520,
+        "team_name": "Cremonese",
+        "points": 14,
+        "played": 11,
+        "goal_diff": -1
+      },
+      {
+        "rank": 12,
+        "team_id": 503,
+        "team_name": "Torino",
+        "points": 14,
+        "played": 11,
+        "goal_diff": -6
+      },
+      {
+        "rank": 13,
+        "team_id": 499,
+        "team_name": "Atalanta",
+        "points": 13,
+        "played": 11,
+        "goal_diff": 2
+      },
+      {
+        "rank": 14,
+        "team_id": 490,
+        "team_name": "Cagliari",
+        "points": 10,
+        "played": 11,
+        "goal_diff": -5
+      },
+      {
+        "rank": 15,
+        "team_id": 867,
+        "team_name": "Lecce",
+        "points": 10,
+        "played": 11,
+        "goal_diff": -6
+      },
+      {
+        "rank": 16,
+        "team_id": 801,
+        "team_name": "Pisa",
+        "points": 9,
+        "played": 11,
+        "goal_diff": -6
+      },
+      {
+        "rank": 17,
+        "team_id": 523,
+        "team_name": "Parma",
+        "points": 8,
+        "played": 11,
+        "goal_diff": -7
+      },
+      {
+        "rank": 18,
+        "team_id": 495,
+        "team_name": "Genoa",
+        "points": 7,
+        "played": 11,
+        "goal_diff": -8
+      },
+      {
+        "rank": 19,
+        "team_id": 504,
+        "team_name": "Verona",
+        "points": 6,
+        "played": 11,
+        "goal_diff": -10
+      },
+      {
+        "rank": 20,
+        "team_id": 502,
+        "team_name": "Fiorentina",
+        "points": 5,
+        "played": 11,
+        "goal_diff": -9
+      }
+    ],
+    "title_race": [
+      505,
+      497,
+      489,
+      492,
+      500
+    ],
+    "top_four_race": [
+      496,
+      895,
+      488,
+      487,
+      494
+    ],
+    "middle_pack": [
+      520,
+      503,
+      499
+    ],
+    "relegation_battle": [
+      523,
+      495,
+      504,
+      502,
+      490,
+      867,
+      801
+    ],
+    "last_updated": "2025-11-20T16:33:06.126613+00:00"
+  },
+  "league_78": {
+    "league_id": 78,
+    "league_name": "Bundesliga",
+    "season": 2025,
+    "standings": [
+      {
+        "rank": 1,
+        "team_id": 157,
+        "team_name": "Bayern München",
+        "points": 28,
+        "played": 10,
+        "goal_diff": 29
+      },
+      {
+        "rank": 2,
+        "team_id": 173,
+        "team_name": "RB Leipzig",
+        "points": 22,
+        "played": 10,
+        "goal_diff": 7
+      },
+      {
+        "rank": 3,
+        "team_id": 165,
+        "team_name": "Borussia Dortmund",
+        "points": 21,
+        "played": 10,
+        "goal_diff": 9
+      },
+      {
+        "rank": 4,
+        "team_id": 172,
+        "team_name": "VfB Stuttgart",
+        "points": 21,
+        "played": 10,
+        "goal_diff": 5
+      },
+      {
+        "rank": 5,
+        "team_id": 168,
+        "team_name": "Bayer Leverkusen",
+        "points": 20,
+        "played": 10,
+        "goal_diff": 10
+      },
+      {
+        "rank": 6,
+        "team_id": 167,
+        "team_name": "1899 Hoffenheim",
+        "points": 19,
+        "played": 10,
+        "goal_diff": 5
+      },
+      {
+        "rank": 7,
+        "team_id": 169,
+        "team_name": "Eintracht Frankfurt",
+        "points": 17,
+        "played": 10,
+        "goal_diff": 4
+      },
+      {
+        "rank": 8,
+        "team_id": 162,
+        "team_name": "Werder Bremen",
+        "points": 15,
+        "played": 10,
+        "goal_diff": -3
+      },
+      {
+        "rank": 9,
+        "team_id": 192,
+        "team_name": "1.FC Köln",
+        "points": 14,
+        "played": 10,
+        "goal_diff": 2
+      },
+      {
+        "rank": 10,
+        "team_id": 160,
+        "team_name": "SC Freiburg",
+        "points": 13,
+        "played": 10,
+        "goal_diff": -1
+      },
+      {
+        "rank": 11,
+        "team_id": 182,
+        "team_name": "Union Berlin",
+        "points": 12,
+        "played": 10,
+        "goal_diff": -4
+      },
+      {
+        "rank": 12,
+        "team_id": 163,
+        "team_name": "Borussia Mönchengladbach",
+        "points": 9,
+        "played": 10,
+        "goal_diff": -6
+      },
+      {
+        "rank": 13,
+        "team_id": 175,
+        "team_name": "Hamburger SV",
+        "points": 9,
+        "played": 10,
+        "goal_diff": -7
+      },
+      {
+        "rank": 14,
+        "team_id": 161,
+        "team_name": "VfL Wolfsburg",
+        "points": 8,
+        "played": 10,
+        "goal_diff": -6
+      },
+      {
+        "rank": 15,
+        "team_id": 170,
+        "team_name": "FC Augsburg",
+        "points": 7,
+        "played": 10,
+        "goal_diff": -10
+      },
+      {
+        "rank": 16,
+        "team_id": 186,
+        "team_name": "FC St. Pauli",
+        "points": 7,
+        "played": 10,
+        "goal_diff": -11
+      },
+      {
+        "rank": 17,
+        "team_id": 164,
+        "team_name": "FSV Mainz 05",
+        "points": 5,
+        "played": 10,
+        "goal_diff": -8
+      },
+      {
+        "rank": 18,
+        "team_id": 180,
+        "team_name": "1. FC Heidenheim",
+        "points": 5,
+        "played": 10,
+        "goal_diff": -15
+      }
+    ],
+    "title_race": [
+      157,
+      173,
+      165,
+      172
+    ],
+    "top_four_race": [
+      168,
+      167,
+      169,
+      162,
+      192
+    ],
+    "middle_pack": [
+      160,
+      182
+    ],
+    "relegation_battle": [
+      170,
+      186,
+      164,
+      180,
+      163,
+      175,
+      161
+    ],
+    "last_updated": "2025-11-20T16:33:06.276808+00:00"
+  },
+  "league_61": {
+    "league_id": 61,
+    "league_name": "Ligue 1",
+    "season": 2025,
+    "standings": [
+      {
+        "rank": 1,
+        "team_id": 85,
+        "team_name": "Paris Saint Germain",
+        "points": 27,
+        "played": 12,
+        "goal_diff": 13
+      },
+      {
+        "rank": 2,
+        "team_id": 81,
+        "team_name": "Marseille",
+        "points": 25,
+        "played": 12,
+        "goal_diff": 17
+      },
+      {
+        "rank": 3,
+        "team_id": 116,
+        "team_name": "Lens",
+        "points": 25,
+        "played": 12,
+        "goal_diff": 10
+      },
+      {
+        "rank": 4,
+        "team_id": 95,
+        "team_name": "Strasbourg",
+        "points": 22,
+        "played": 12,
+        "goal_diff": 8
+      },
+      {
+        "rank": 5,
+        "team_id": 79,
+        "team_name": "Lille",
+        "points": 20,
+        "played": 12,
+        "goal_diff": 8
+      },
+      {
+        "rank": 6,
+        "team_id": 91,
+        "team_name": "Monaco",
+        "points": 20,
+        "played": 12,
+        "goal_diff": 3
+      },
+      {
+        "rank": 7,
+        "team_id": 80,
+        "team_name": "Lyon",
+        "points": 20,
+        "played": 12,
+        "goal_diff": 3
+      },
+      {
+        "rank": 8,
+        "team_id": 94,
+        "team_name": "Rennes",
+        "points": 18,
+        "played": 12,
+        "goal_diff": 2
+      },
+      {
+        "rank": 9,
+        "team_id": 84,
+        "team_name": "Nice",
+        "points": 17,
+        "played": 12,
+        "goal_diff": -1
+      },
+      {
+        "rank": 10,
+        "team_id": 96,
+        "team_name": "Toulouse",
+        "points": 16,
+        "played": 12,
+        "goal_diff": 2
+      },
+      {
+        "rank": 11,
+        "team_id": 114,
+        "team_name": "Paris FC",
+        "points": 14,
+        "played": 12,
+        "goal_diff": -3
+      },
+      {
+        "rank": 12,
+        "team_id": 111,
+        "team_name": "Le Havre",
+        "points": 14,
+        "played": 12,
+        "goal_diff": -4
+      },
+      {
+        "rank": 13,
+        "team_id": 77,
+        "team_name": "Angers",
+        "points": 13,
+        "played": 12,
+        "goal_diff": -5
+      },
+      {
+        "rank": 14,
+        "team_id": 112,
+        "team_name": "Metz",
+        "points": 11,
+        "played": 12,
+        "goal_diff": -15
+      },
+      {
+        "rank": 15,
+        "team_id": 106,
+        "team_name": "Stade Brestois 29",
+        "points": 10,
+        "played": 12,
+        "goal_diff": -7
+      },
+      {
+        "rank": 16,
+        "team_id": 83,
+        "team_name": "Nantes",
+        "points": 10,
+        "played": 12,
+        "goal_diff": -7
+      },
+      {
+        "rank": 17,
+        "team_id": 97,
+        "team_name": "Lorient",
+        "points": 10,
+        "played": 12,
+        "goal_diff": -12
+      },
+      {
+        "rank": 18,
+        "team_id": 108,
+        "team_name": "Auxerre",
+        "points": 7,
+        "played": 12,
+        "goal_diff": -12
+      }
+    ],
+    "title_race": [
+      85,
+      81,
+      116
+    ],
+    "top_four_race": [
+      95,
+      79,
+      91,
+      80,
+      94,
+      84
+    ],
+    "middle_pack": [
+      96,
+      114,
+      111
+    ],
+    "relegation_battle": [
+      106,
+      83,
+      97,
+      108,
+      77,
+      112
+    ],
+    "last_updated": "2025-11-20T16:33:06.422955+00:00"
+  },
+  "league_40": {
+    "league_id": 40,
+    "league_name": "Championship",
+    "season": 2025,
+    "standings": [
+      {
+        "rank": 1,
+        "team_id": 1346,
+        "team_name": "Coventry",
+        "points": 34,
+        "played": 15,
+        "goal_diff": 27
+      },
+      {
+        "rank": 2,
+        "team_id": 70,
+        "team_name": "Middlesbrough",
+        "points": 29,
+        "played": 15,
+        "goal_diff": 6
+      },
+      {
+        "rank": 3,
+        "team_id": 75,
+        "team_name": "Stoke City",
+        "points": 27,
+        "played": 15,
+        "goal_diff": 11
+      },
+      {
+        "rank": 4,
+        "team_id": 59,
+        "team_name": "Preston",
+        "points": 26,
+        "played": 15,
+        "goal_diff": 6
+      },
+      {
+        "rank": 5,
+        "team_id": 64,
+        "team_name": "Hull City",
+        "points": 25,
+        "played": 15,
+        "goal_diff": 2
+      },
+      {
+        "rank": 6,
+        "team_id": 58,
+        "team_name": "Millwall",
+        "points": 25,
+        "played": 15,
+        "goal_diff": -3
+      },
+      {
+        "rank": 7,
+        "team_id": 57,
+        "team_name": "Ipswich",
+        "points": 23,
+        "played": 14,
+        "goal_diff": 10
+      },
+      {
+        "rank": 8,
+        "team_id": 56,
+        "team_name": "Bristol City",
+        "points": 23,
+        "played": 15,
+        "goal_diff": 4
+      },
+      {
+        "rank": 9,
+        "team_id": 1335,
+        "team_name": "Charlton",
+        "points": 23,
+        "played": 15,
+        "goal_diff": 4
+      },
+      {
+        "rank": 10,
+        "team_id": 69,
+        "team_name": "Derby",
+        "points": 23,
+        "played": 15,
+        "goal_diff": 1
+      },
+      {
+        "rank": 11,
+        "team_id": 54,
+        "team_name": "Birmingham",
+        "points": 21,
+        "played": 15,
+        "goal_diff": 3
+      },
+      {
+        "rank": 12,
+        "team_id": 46,
+        "team_name": "Leicester",
+        "points": 21,
+        "played": 15,
+        "goal_diff": 2
+      },
+      {
+        "rank": 13,
+        "team_id": 1837,
+        "team_name": "Wrexham",
+        "points": 21,
+        "played": 15,
+        "goal_diff": 1
+      },
+      {
+        "rank": 14,
+        "team_id": 60,
+        "team_name": "West Brom",
+        "points": 21,
+        "played": 15,
+        "goal_diff": -2
+      },
+      {
+        "rank": 15,
+        "team_id": 38,
+        "team_name": "Watford",
+        "points": 20,
+        "played": 15,
+        "goal_diff": 1
+      },
+      {
+        "rank": 16,
+        "team_id": 72,
+        "team_name": "QPR",
+        "points": 19,
+        "played": 15,
+        "goal_diff": -6
+      },
+      {
+        "rank": 17,
+        "team_id": 41,
+        "team_name": "Southampton",
+        "points": 18,
+        "played": 15,
+        "goal_diff": -3
+      },
+      {
+        "rank": 18,
+        "team_id": 76,
+        "team_name": "Swansea",
+        "points": 17,
+        "played": 15,
+        "goal_diff": -4
+      },
+      {
+        "rank": 19,
+        "team_id": 67,
+        "team_name": "Blackburn",
+        "points": 16,
+        "played": 14,
+        "goal_diff": -5
+      },
+      {
+        "rank": 20,
+        "team_id": 1355,
+        "team_name": "Portsmouth",
+        "points": 14,
+        "played": 15,
+        "goal_diff": -8
+      },
+      {
+        "rank": 21,
+        "team_id": 1338,
+        "team_name": "Oxford United",
+        "points": 13,
+        "played": 15,
+        "goal_diff": -6
+      },
+      {
+        "rank": 22,
+        "team_id": 62,
+        "team_name": "Sheffield Utd",
+        "points": 10,
+        "played": 15,
+        "goal_diff": -15
+      },
+      {
+        "rank": 23,
+        "team_id": 71,
+        "team_name": "Norwich",
+        "points": 9,
+        "played": 15,
+        "goal_diff": -9
+      },
+      {
+        "rank": 24,
+        "team_id": 74,
+        "team_name": "Sheffield Wednesday",
+        "points": -4,
+        "played": 15,
+        "goal_diff": -17
+      }
+    ],
+    "title_race": [
+      1346,
+      70,
+      75
+    ],
+    "top_four_race": [
+      59,
+      64,
+      58,
+      57,
+      56,
+      1335,
+      69,
+      54,
+      46,
+      1837,
+      60,
+      38
+    ],
+    "middle_pack": [
+      72,
+      41,
+      76
+    ],
+    "relegation_battle": [
+      62,
+      71,
+      74,
+      67,
+      1355,
+      1338
+    ],
+    "last_updated": "2025-11-20T16:33:06.599577+00:00"
+  }
+}

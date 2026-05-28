@@ -1,0 +1,140 @@
+{
+  "Premier League": [
+    {
+      "name": "North London Derby",
+      "teams": [
+        "Arsenal",
+        "Tottenham"
+      ]
+    },
+    {
+      "name": "Merseyside Derby",
+      "teams": [
+        "Liverpool",
+        "Everton"
+      ]
+    },
+    {
+      "name": "Manchester Derby",
+      "teams": [
+        "Manchester United",
+        "Manchester City"
+      ]
+    },
+    {
+      "name": "Northwest Derby",
+      "teams": [
+        "Liverpool",
+        "Manchester United"
+      ]
+    }
+  ],
+  "La Liga": [
+    {
+      "name": "El Clásico",
+      "teams": [
+        "Real Madrid",
+        "Barcelona"
+      ]
+    },
+    {
+      "name": "El Derbi Madrileño",
+      "teams": [
+        "Real Madrid",
+        "Atletico Madrid"
+      ]
+    },
+    {
+      "name": "El Derbi Barceloní",
+      "teams": [
+        "Barcelona",
+        "Espanyol"
+      ]
+    },
+    {
+      "name": "Derbi Sevillano",
+      "teams": [
+        "Sevilla",
+        "Real Betis"
+      ]
+    }
+  ],
+  "Serie A": [
+    {
+      "name": "Derby della Madonnina",
+      "teams": [
+        "AC Milan",
+        "Inter"
+      ]
+    },
+    {
+      "name": "Derby d'Italia",
+      "teams": [
+        "Juventus",
+        "Inter"
+      ]
+    },
+    {
+      "name": "Derby della Capitale",
+      "teams": [
+        "Roma",
+        "Lazio"
+      ]
+    },
+    {
+      "name": "Derby della Mole",
+      "teams": [
+        "Juventus",
+        "Torino"
+      ]
+    }
+  ],
+  "Bundesliga": [
+    {
+      "name": "Der Klassiker",
+      "teams": [
+        "Bayern Munich",
+        "Borussia Dortmund"
+      ]
+    },
+    {
+      "name": "Revierderby",
+      "teams": [
+        "Borussia Dortmund",
+        "Schalke 04"
+      ]
+    }
+  ],
+  "Ligue 1": [
+    {
+      "name": "Le Classique",
+      "teams": [
+        "Paris Saint Germain",
+        "Marseille"
+      ]
+    },
+    {
+      "name": "Derby du Rhône",
+      "teams": [
+        "Lyon",
+        "Saint-Etienne"
+      ]
+    }
+  ],
+  "Championship": [
+    {
+      "name": "East Midlands Derby",
+      "teams": [
+        "Derby County",
+        "Nottingham Forest"
+      ]
+    },
+    {
+      "name": "West Yorkshire Derby",
+      "teams": [
+        "Leeds United",
+        "Huddersfield"
+      ]
+    }
+  ]
+}

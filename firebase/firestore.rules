@@ -1,0 +1,201 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper function to check authentication
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function to check if two users are friends
+    function isFriend(userId1, userId2) {
+      return exists(/databases/$(database)/documents/friendships/$(userId1 + '_' + userId2)) ||
+             exists(/databases/$(database)/documents/friendships/$(userId2 + '_' + userId1));
+    }
+    
+    // User profiles: Anyone can read, only owner can write
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // Usernames: Public read (for availability check), authenticated write (for reservation)
+    match /usernames/{username} {
+      allow read: if true; // Anyone can check username availability
+      allow create: if isAuthenticated();
+      allow update, delete: if false; // Only Cloud Functions can update/delete
+    }
+    
+    // Emails: Public read (for availability check), authenticated write (for reservation)
+    match /emails/{email} {
+      allow read: if true; // Anyone can check email availability
+      allow create: if isAuthenticated();
+      allow update, delete: if false; // Only Cloud Functions can update/delete
+    }
+    
+    // League Standings: Public read (for smart recommendations), only Cloud Functions can write
+    match /standings/{leagueDoc} {
+      allow read: if true; // Public data - anyone can read standings
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Banter moments: Owner and friends can read, only owner can write
+    match /moments/{momentId} {
+      allow read: if isAuthenticated() && 
+                     (resource.data.userId == request.auth.uid ||
+                      isFriend(request.auth.uid, resource.data.userId));
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAuthenticated() && 
+                               request.auth.uid == resource.data.userId;
+    }
+    
+    // Friendships: Participants can read/update, anyone authenticated can create
+    match /friendships/{friendshipId} {
+      allow read: if isAuthenticated() && 
+                     (resource == null ||
+                      resource.data.userId1 == request.auth.uid ||
+                      resource.data.userId2 == request.auth.uid);
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated() &&
+                       request.auth.uid in [resource.data.userId1, resource.data.userId2];
+      allow delete: if isAuthenticated() &&
+                       request.auth.uid in [resource.data.userId1, resource.data.userId2];
+    }
+    
+    // Match data: Anyone authenticated can read, only Cloud Functions can write
+    match /matches/{matchId} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Live match data: Anyone authenticated can read, only Cloud Functions can write
+    match /liveMatches/{matchId} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Metadata: Anyone authenticated can read, only Cloud Functions can write
+    match /metadata/{document} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Banters: Public read if isPublic, authenticated create (owner only), owner update/delete
+    match /banters/{banterId} {
+      allow read: if resource.data.isPublic == true || 
+                     (isAuthenticated() && (
+                       resource.data.userId == request.auth.uid ||
+                       isFriend(request.auth.uid, resource.data.userId)
+                     ));
+      allow create: if isAuthenticated() &&
+                       request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAuthenticated() &&
+                              resource.data.userId == request.auth.uid;
+    }
+    
+    // Banter Moments: Anyone authenticated can read (for social discovery), owner can create/update/delete
+    match /banterMoments/{banterId} {
+      allow read: if isAuthenticated(); // Public read for social feed
+      allow create: if isAuthenticated() &&
+                       request.resource.data.userId == request.auth.uid;
+      allow update: if isAuthenticated() &&
+                       (resource.data.userId == request.auth.uid || 
+                        request.resource.data.keys().hasOnly(['upvotes', 'downvotes', 'voteScore', 'commentCount']));
+      allow delete: if isAuthenticated() &&
+                       resource.data.userId == request.auth.uid;
+    }
+    
+    // Votes: Anyone authenticated can read, owner can create/delete their own votes
+    match /votes/{voteId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated() &&
+                       request.resource.data.userId == request.auth.uid;
+      allow update: if isAuthenticated() &&
+                       resource.data.userId == request.auth.uid;
+      allow delete: if isAuthenticated() &&
+                       resource.data.userId == request.auth.uid;
+    }
+    
+    // Comments: Anyone authenticated can read, owner can create/update/delete their own comments
+    // Friends-of-friends can read/comment on friend posts (extended network)
+    match /comments/{commentId} {
+      allow read: if isAuthenticated(); // Anyone can read comments
+      allow create: if isAuthenticated() &&
+                       request.resource.data.userId == request.auth.uid;
+      allow update: if isAuthenticated() &&
+                       resource.data.userId == request.auth.uid;
+      allow delete: if isAuthenticated() &&
+                       resource.data.userId == request.auth.uid;
+    }
+    
+    // Banter History: For comeback tracking, anyone authenticated can read, owner can write
+    match /banterHistory/{historyId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() &&
+                      request.resource.data.userId == request.auth.uid;
+    }
+    
+    // Match Events: Anyone authenticated can read, only Cloud Functions can write
+    match /matchEvents/{eventId} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Match Statistics: Anyone authenticated can read, only Cloud Functions can write
+    match /matchStatistics/{matchId} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // User Notifications: Only owner can read, only Cloud Functions can write
+    match /userNotifications/{userId}/events/{eventId} {
+      allow read: if isAuthenticated() && request.auth.uid == userId;
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Moment Comments: Anyone authenticated can read, owner can write
+    match /momentComments/{commentId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated() &&
+                       request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAuthenticated() &&
+                               resource.data.userId == request.auth.uid;
+    }
+    
+    // Game Threads: Anyone authenticated can read/write messages
+    match /gameThreads/{matchId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated(); // Allow updating thread metadata
+      
+      // Messages subcollection
+      match /messages/{messageId} {
+        allow read: if isAuthenticated();
+        allow create: if isAuthenticated() &&
+                         request.resource.data.userId == request.auth.uid;
+        allow update: if isAuthenticated() &&
+                         resource.data.userId == request.auth.uid;
+        allow delete: if isAuthenticated() &&
+                         resource.data.userId == request.auth.uid;
+      }
+    }
+    
+    // Thread Mention Notifications: Only Cloud Functions can write (for dedup tracking)
+    match /threadMentionNotifications/{userId}/{document=**} {
+      allow read: if isAuthenticated() && request.auth.uid == userId;
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Banter Notifications: Only Cloud Functions can write (for dedup tracking)
+    match /banterNotifications/{userId}/{document=**} {
+      allow read: if isAuthenticated() && request.auth.uid == userId;
+      allow write: if false; // Only Cloud Functions can write
+    }
+    
+    // Comment Mention Notifications: Only Cloud Functions can write (for dedup tracking)
+    match /commentMentionNotifications/{userId}/{document=**} {
+      allow read: if isAuthenticated() && request.auth.uid == userId;
+      allow write: if false; // Only Cloud Functions can write
+    }
+  }
+}
+
